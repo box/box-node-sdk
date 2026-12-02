@@ -1246,7 +1246,7 @@ See the endpoint docs at
 
 <!-- sample post_shuttle_reports_v2026.0 -->
 ```ts
-await client.shuttle.createShuttleReportV2026R0({ runId: resourceId, format: "csv" as ShuttleReportCreateRequestV2026R0FormatField, sections: ["summary"] } satisfies ShuttleReportCreateRequestV2026R0)
+await client.shuttle.createShuttleReportV2026R0({ runId: resourceId, format: "csv" as ShuttleReportCreateRequestV2026R0FormatField, sections: ["transfer_overview"] } satisfies ShuttleReportCreateRequestV2026R0)
 ```
 
 ### Arguments

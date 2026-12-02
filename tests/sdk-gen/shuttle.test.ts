@@ -291,7 +291,7 @@ test('testShuttleReportsWithNonExistentIdV2026R0', async function testShuttleRep
     await client.shuttle.createShuttleReportV2026R0({
       runId: resourceId,
       format: 'csv' as ShuttleReportCreateRequestV2026R0FormatField,
-      sections: ['summary'],
+      sections: ['transfer_overview'],
     } satisfies ShuttleReportCreateRequestV2026R0);
   }).rejects.toThrow();
   await expect(async () => {
