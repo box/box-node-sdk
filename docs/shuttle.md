@@ -1242,7 +1242,7 @@ See the endpoint docs at
 await client.shuttle.createShuttleReportV2026R0({
   runId: resourceId,
   format: 'csv' as ShuttleReportCreateRequestV2026R0FormatField,
-  sections: ['summary'],
+  sections: ['transfer_overview'],
 } satisfies ShuttleReportCreateRequestV2026R0);
 ```
 
