@@ -2,6 +2,22 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+## [4.21.0](https://github.com/box/box-node-sdk/compare/v4.20.0...v4.21.0) (2026-12-02)
+
+
+### ⚠ BREAKING CHANGES
+
+* **boxsdkgen:** Rename search parameter to `deleterUserIds` (box/box-openapi#631) (#1736)
+
+### New Features and Enhancements
+
+* **boxsdkgen:** add AI sessions manager and API support (box/box-openapi[#630](https://github.com/box/box-node-sdk/issues/630)) ([#1730](https://github.com/box/box-node-sdk/issues/1730)) ([c49e870](https://github.com/box/box-node-sdk/commit/c49e870c44e04e61f85d113f3c80b3ab36548e35))
+
+
+### Bug Fixes
+
+* **boxsdkgen:** Rename search parameter to `deleterUserIds` (box/box-openapi[#631](https://github.com/box/box-node-sdk/issues/631)) ([#1736](https://github.com/box/box-node-sdk/issues/1736)) ([2e0c212](https://github.com/box/box-node-sdk/commit/2e0c2129f1d77400a9e06373ff76707fb34ec204))
+
 ## [4.20.0](https://github.com/box/box-node-sdk/compare/v4.19.0...v4.20.0) (2026-11-18)
 
 
