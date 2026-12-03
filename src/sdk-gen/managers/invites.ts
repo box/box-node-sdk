@@ -215,9 +215,6 @@ export class InvitesManager {
    * 14 days. Only unmanaged users can be invited this way. An unmanaged user
    * is a free user whose email domain matches one of the enterprise's
    * domains. Availability depends on the enterprise's plan.
-   *
-   * This method requires the "Manage An Enterprise" scope enabled for
-   * the application, which can be enabled within the developer console.
    * @param {CreateInviteRequestBody} requestBody Request body of createInvite method
    * @param {CreateInviteOptionalsInput} optionalsInput
    * @returns {Promise<Invite>}
