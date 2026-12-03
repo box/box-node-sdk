@@ -2,6 +2,13 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+## [10.21.0](https://github.com/box/box-node-sdk/compare/v10.20.0...v10.21.0) (2026-12-03)
+
+
+### New Features and Enhancements
+
+* add AI sessions manager and API support (box/box-openapi[#630](https://github.com/box/box-node-sdk/issues/630)) ([#1729](https://github.com/box/box-node-sdk/issues/1729)) ([63daedb](https://github.com/box/box-node-sdk/commit/63daedb13c5fa237d4a543887cb11f10f664b971))
+
 ## [10.20.0](https://github.com/box/box-node-sdk/compare/v10.19.0...v10.20.0) (2026-11-18)
 
 
