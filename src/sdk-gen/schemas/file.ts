@@ -130,7 +130,7 @@ export interface FileSharedLinkField {
    *
    * If this field is omitted when creating the shared link, the access level
    * will be set to the default access level specified by the enterprise admin. */
-  readonly access?: FileSharedLinkAccessField;
+  readonly access: FileSharedLinkAccessField;
   /**
    * The effective access level for the shared link. This can be a more
    * restrictive access level than the value in the `access` field when the
@@ -485,10 +485,7 @@ export function serializeFileSharedLinkField(
     ['download_url']: val.downloadUrl,
     ['vanity_url']: val.vanityUrl,
     ['vanity_name']: val.vanityName,
-    ['access']:
-      val.access == void 0
-        ? val.access
-        : serializeFileSharedLinkAccessField(val.access),
+    ['access']: serializeFileSharedLinkAccessField(val.access),
     ['effective_access']: serializeFileSharedLinkEffectiveAccessField(
       val.effectiveAccess
     ),
@@ -554,10 +551,13 @@ export function deserializeFileSharedLinkField(
   }
   const vanityName: undefined | string =
     val.vanity_name == void 0 ? void 0 : val.vanity_name;
-  const access: undefined | FileSharedLinkAccessField =
-    val.access == void 0
-      ? void 0
-      : deserializeFileSharedLinkAccessField(val.access);
+  if (val.access == void 0) {
+    throw new BoxSdkError({
+      message: 'Expecting "access" of type "FileSharedLinkField" to be defined',
+    });
+  }
+  const access: FileSharedLinkAccessField =
+    deserializeFileSharedLinkAccessField(val.access);
   if (val.effective_access == void 0) {
     throw new BoxSdkError({
       message:
