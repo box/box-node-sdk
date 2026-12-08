@@ -623,8 +623,8 @@ export interface CopyFileRequestBody {
    * There are some restrictions to the file name. Names containing
    * non-printable ASCII characters, forward and backward slashes
    * (`/`, `\`), and protected names like `.` and `..` are
-   * automatically sanitized by removing the non-allowed
-   * characters. */
+   * automatically sanitized. For example, a forward slash is
+   * replaced with an underscore (`_`). */
   readonly name?: string;
   /**
    * An optional ID of the specific file version to copy. */
