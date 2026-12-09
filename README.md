@@ -29,6 +29,7 @@
   - [Version schedule](#version-schedule)
 - [Contributing](#contributing)
 - [FIPS 140-2 Compliance](#fips-140-2-compliance)
+- [Post-Quantum TLS](#post-quantum-tls)
 - [Questions, Bugs, and Feature Requests?](#questions-bugs-and-feature-requests)
 - [Copyright and License](#copyright-and-license)
 
@@ -200,6 +201,15 @@ However, some actions are required to enable this functionality.
 By default, the version of OpenSSL Node.js includes is not FIPS enabled. Therefore, if you want to use OpenSSL 3.0 with FIPS, you need to [build OpenSSL 3.0 with FIPS enabled](https://github.com/openssl/openssl/blob/master/README-FIPS.md) and then build Node.js use the shared OpenSSL 3.0 library.
 
 According to [Node.js OpenSSL Strategy](https://github.com/nodejs/TSC/blob/main/OpenSSL-Strategy.md) document, you can use the OpenSSL 3.0 from Node.js v16 or later.
+
+# Post-Quantum TLS
+
+The SDK negotiates hybrid post-quantum key exchange (`X25519MLKEM768`) with Box over TLS 1.3 whenever the Node.js runtime supports it. No SDK configuration is needed.
+Whether a connection is post-quantum protected depends on your runtime version and on any settings that limit connections to TLS 1.2,
+such as `NODE_OPTIONS=--tls-max-v1.2` or custom agent options that set `maxVersion` or `secureProtocol`.
+
+For runtime requirements, settings to check, and how to verify negotiation, see the
+[post-quantum TLS guide](https://developer.box.com/guides/security/post-quantum-tls/).
 
 # Questions, Bugs, and Feature Requests?
 
