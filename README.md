@@ -6,7 +6,7 @@
 
 [![Project Status](http://opensource.box.com/badges/active.svg)](http://opensource.box.com/badges)
 [![Known Vulnerabilities](https://snyk.io/test/github/box/box-node-sdk/badge.svg)](https://snyk.io/test/github/box/box-node-sdk)
-![Platform](https://img.shields.io/badge/node-18--24-blue)
+![Platform](https://img.shields.io/badge/node-18--26-blue)
 [![Coverage](https://coveralls.io/repos/github/box/box-node-sdk/badge.svg?branch=main)](https://coveralls.io/github/box/box-node-sdk?branch=main)
 
 <!-- START doctoc generated TOC please keep comment here to allow auto update -->
