@@ -143,7 +143,7 @@ export interface SignTemplate {
   /**
    * Array of signers for the template.
    *
-   * **Note**: It may happen that some signers specified in the template belong to conflicting [segments](https://developer.box.com/reference/resources/shield-information-barrier-segment-member) (user groups).
+   * **Note**: It may happen that some signers specified in the template belong to conflicting [segments](https://developer.box.com/reference/shield-information-barrier-segment-members-resources#shield-information-barrier-segment-member) (user groups).
    * This means that due to the security policies, users are assigned to segments to prevent exchanges or communication that could lead to ethical conflicts.
    * In such a case, an attempt to send a sign request based on a template that lists signers in conflicting segments will result in an error.
    *
@@ -326,7 +326,8 @@ export function deserializeSignTemplateAdditionalInfoField(
     });
   }
   const nonEditable:
-    undefined | readonly SignTemplateAdditionalInfoNonEditableField[] =
+    | undefined
+    | readonly SignTemplateAdditionalInfoNonEditableField[] =
     val.non_editable == void 0
       ? void 0
       : sdIsList(val.non_editable)

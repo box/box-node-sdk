@@ -22,7 +22,10 @@ import { sdIsString } from '../serialization/json';
 import { sdIsList } from '../serialization/json';
 import { sdIsMap } from '../serialization/json';
 export type SignRequestCreateRequestSignatureColorField =
-  'blue' | 'black' | 'red' | string;
+  | 'blue'
+  | 'black'
+  | 'red'
+  | string;
 export type SignRequestCreateRequest = SignRequestBase & {
   /**
    * List of files to create a signing document from. This is currently limited to ten files. Only the ID and type fields are required for each file. */
@@ -34,7 +37,7 @@ export type SignRequestCreateRequest = SignRequestBase & {
    * Array of signers for the signature request. 35 is the
    * max number of signers permitted.
    *
-   * **Note**: It may happen that some signers belong to conflicting [segments](https://developer.box.com/reference/resources/shield-information-barrier-segment-member) (user groups).
+   * **Note**: It may happen that some signers belong to conflicting [segments](https://developer.box.com/reference/shield-information-barrier-segment-members-resources#shield-information-barrier-segment-member) (user groups).
    * This means that due to the security policies, users are assigned to segments to prevent exchanges or communication that could lead to ethical conflicts.
    * In such a case, an attempt to send the sign request will result in an error.
    *
@@ -125,7 +128,8 @@ export function deserializeSignRequestCreateRequest(
           }) as readonly any[])
         : [];
   const signatureColor:
-    undefined | SignRequestCreateRequestSignatureColorField =
+    | undefined
+    | SignRequestCreateRequestSignatureColorField =
     val.signature_color == void 0
       ? void 0
       : deserializeSignRequestCreateRequestSignatureColorField(
