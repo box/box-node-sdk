@@ -81,7 +81,7 @@ test('test_createGetDeleteWeblink', async function test_createGetDeleteWeblink()
   if (!(updatedWeblink.name == updatedName)) {
     throw new Error('Assertion failed');
   }
-  if (!((toString(updatedWeblink.sharedLink!.access!) as string) == 'open')) {
+  if (!((toString(updatedWeblink.sharedLink!.access) as string) == 'open')) {
     throw new Error('Assertion failed');
   }
   await client.webLinks.deleteWebLinkById(weblink.id);
