@@ -8,7 +8,7 @@
 ![build](https://github.com/box/box-node-sdk/actions/workflows/build_and_test.yml/badge.svg)
 [![npm version](https://badge.fury.io/js/box-node-sdk.svg)](https://badge.fury.io/js/box-node-sdk)
 [![image](https://img.shields.io/npm/dm/box-node-sdk.svg)](https://badge.fury.io/js/box-node-sdk)
-![Platform](https://img.shields.io/badge/node-18--22-blue)
+![Platform](https://img.shields.io/badge/node-18--26-blue)
 [![Coverage](https://coveralls.io/repos/github/box/box-node-sdk/badge.svg?branch=main)](https://coveralls.io/github/box/box-node-sdk?branch=main)
 
 <!-- START doctoc generated TOC please keep comment here to allow auto update -->
