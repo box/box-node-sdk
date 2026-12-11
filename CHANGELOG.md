@@ -2,6 +2,17 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+## [10.22.0](https://github.com/box/box-node-sdk/compare/v10.21.0...v10.22.0) (2026-12-11)
+
+
+### ⚠ BREAKING CHANGES
+
+* Require shared link access fields in file, folder, and web link schemas (box/box-openapi#634) (#1762)
+
+### Bug Fixes
+
+* Require shared link access fields in file, folder, and web link schemas (box/box-openapi[#634](https://github.com/box/box-node-sdk/issues/634)) ([#1762](https://github.com/box/box-node-sdk/issues/1762)) ([6412f1a](https://github.com/box/box-node-sdk/commit/6412f1ac481c2d5bc8e1aa8661fa9778419f0f94))
+
 ## [10.21.0](https://github.com/box/box-node-sdk/compare/v10.20.0...v10.21.0) (2026-12-03)
 
 
