@@ -5,6 +5,10 @@ All notable changes to this project will be documented in this file. See [standa
 ## [4.22.0](https://github.com/box/box-node-sdk/compare/v4.21.0...v4.22.0) (2026-12-11)
 
 
+### ⚠ BREAKING CHANGES
+
+* **boxsdkgen:** Require `access` in shared link schemas (box/box-openapi#634) (#1763)
+
 ### Bug Fixes
 
 * **boxsdkgen:** Require `access` in shared link schemas (box/box-openapi[#634](https://github.com/box/box-node-sdk/issues/634)) ([#1763](https://github.com/box/box-node-sdk/issues/1763)) ([0c8d5d1](https://github.com/box/box-node-sdk/commit/0c8d5d18d13a4834fc3da2bbb6d4c99d5e680af5))
