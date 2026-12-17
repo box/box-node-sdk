@@ -11,7 +11,7 @@ import { sdIsList } from '../../serialization/json';
 import { sdIsMap } from '../../serialization/json';
 export interface ShuttleJobUpdateRequestV2026R0AccountMappingField {
   /**
-   * Whether account mapping is enabled for the shuttle job. */
+   * Whether account mapping is enabled for the Shuttle job. */
   readonly isEnabled?: boolean;
   /**
    * The strategy used to resolve permission conflicts. `null` when
@@ -65,20 +65,20 @@ export interface ShuttleJobUpdateRequestV2026R0SettingsField {
 }
 export interface ShuttleJobUpdateRequestV2026R0 {
   /**
-   * The human-readable name of the shuttle job. */
+   * The human-readable name of the Shuttle job. */
   readonly name?: string;
   /**
-   * An optional free-form comment describing the shuttle job. */
+   * An optional free-form comment describing the Shuttle job. */
   readonly comment?: string | null;
   /**
-   * A list of free-form tags associated with the shuttle job. */
+   * A list of free-form tags associated with the Shuttle job. */
   readonly tags?: readonly string[];
   /**
    * The account mapping configuration that controls how source identities
    * and permissions are translated into Box. */
   readonly accountMapping?: ShuttleJobUpdateRequestV2026R0AccountMappingField;
   /**
-   * The tunable settings that control how the shuttle job runs. */
+   * The tunable settings that control how the Shuttle job runs. */
   readonly settings?: ShuttleJobUpdateRequestV2026R0SettingsField;
   readonly rawData?: SerializedData;
 }
@@ -115,7 +115,8 @@ export function deserializeShuttleJobUpdateRequestV2026R0AccountMappingField(
   const isEnabled: undefined | boolean =
     val.is_enabled == void 0 ? void 0 : val.is_enabled;
   const permissionConflictStrategy:
-    ShuttleJobPermissionConflictStrategyV2026R0 | undefined =
+    | ShuttleJobPermissionConflictStrategyV2026R0
+    | undefined =
     val.permission_conflict_strategy == void 0
       ? void 0
       : deserializeShuttleJobPermissionConflictStrategyV2026R0(
@@ -368,7 +369,8 @@ export function deserializeShuttleJobUpdateRequestV2026R0(
           }) as readonly any[])
         : [];
   const accountMapping:
-    undefined | ShuttleJobUpdateRequestV2026R0AccountMappingField =
+    | undefined
+    | ShuttleJobUpdateRequestV2026R0AccountMappingField =
     val.account_mapping == void 0
       ? void 0
       : deserializeShuttleJobUpdateRequestV2026R0AccountMappingField(

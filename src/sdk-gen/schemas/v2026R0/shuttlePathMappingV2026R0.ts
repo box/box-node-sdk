@@ -18,14 +18,14 @@ import { sdIsMap } from '../../serialization/json';
 export type ShuttlePathMappingV2026R0TypeField = 'shuttle_path_mapping';
 export class ShuttlePathMappingV2026R0 {
   /**
-   * The unique identifier for the shuttle path mapping. */
+   * The unique identifier for the Shuttle path mapping. */
   readonly id!: string;
   /**
    * The value will always be `shuttle_path_mapping`. */
   readonly type: ShuttlePathMappingV2026R0TypeField =
     'shuttle_path_mapping' as ShuttlePathMappingV2026R0TypeField;
   /**
-   * The unique identifier of the shuttle job this mapping belongs to. */
+   * The unique identifier of the Shuttle job this mapping belongs to. */
   readonly jobId!: string;
   /**
    * Whether this source path is skipped during the migration. */
@@ -65,13 +65,13 @@ export class ShuttlePathMappingV2026R0 {
 }
 export interface ShuttlePathMappingV2026R0Input {
   /**
-   * The unique identifier for the shuttle path mapping. */
+   * The unique identifier for the Shuttle path mapping. */
   readonly id: string;
   /**
    * The value will always be `shuttle_path_mapping`. */
   readonly type?: ShuttlePathMappingV2026R0TypeField;
   /**
-   * The unique identifier of the shuttle job this mapping belongs to. */
+   * The unique identifier of the Shuttle job this mapping belongs to. */
   readonly jobId: string;
   /**
    * Whether this source path is skipped during the migration. */

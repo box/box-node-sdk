@@ -7,13 +7,14 @@ import { sdIsString } from '../../serialization/json';
 import { sdIsList } from '../../serialization/json';
 import { sdIsMap } from '../../serialization/json';
 export type ShuttleSystemCreateRequestV2026R0SystemTypeField =
-  'windows' | string;
+  | 'windows'
+  | string;
 export class ShuttleSystemCreateRequestV2026R0 {
   /**
-   * The display name for the new shuttle system. */
+   * The display name for the new Shuttle system. */
   readonly name!: string;
   /**
-   * The public system type identifier for the new shuttle system. Only
+   * The public system type identifier for the new Shuttle system. Only
    * `windows` is currently supported through the public API. */
   readonly systemType: ShuttleSystemCreateRequestV2026R0SystemTypeField =
     'windows' as ShuttleSystemCreateRequestV2026R0SystemTypeField;
@@ -35,10 +36,10 @@ export class ShuttleSystemCreateRequestV2026R0 {
 }
 export interface ShuttleSystemCreateRequestV2026R0Input {
   /**
-   * The display name for the new shuttle system. */
+   * The display name for the new Shuttle system. */
   readonly name: string;
   /**
-   * The public system type identifier for the new shuttle system. Only
+   * The public system type identifier for the new Shuttle system. Only
    * `windows` is currently supported through the public API. */
   readonly systemType?: ShuttleSystemCreateRequestV2026R0SystemTypeField;
   readonly rawData?: SerializedData;
@@ -143,7 +144,8 @@ export function deserializeShuttleSystemCreateRequestV2026R0Input(
   }
   const name: string = val.name;
   const systemType:
-    undefined | ShuttleSystemCreateRequestV2026R0SystemTypeField =
+    | undefined
+    | ShuttleSystemCreateRequestV2026R0SystemTypeField =
     val.systemType == void 0
       ? void 0
       : deserializeShuttleSystemCreateRequestV2026R0SystemTypeField(

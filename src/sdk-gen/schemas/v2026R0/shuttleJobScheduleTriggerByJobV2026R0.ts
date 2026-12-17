@@ -8,14 +8,17 @@ import { sdIsList } from '../../serialization/json';
 import { sdIsMap } from '../../serialization/json';
 export type ShuttleJobScheduleTriggerByJobV2026R0TypeField = 'by_job';
 export type ShuttleJobScheduleTriggerByJobV2026R0LastRunConditionField =
-  'always' | 'on_success' | 'on_finish' | string;
+  | 'always'
+  | 'on_success'
+  | 'on_finish'
+  | string;
 export class ShuttleJobScheduleTriggerByJobV2026R0 {
   /**
    * The value will always be `by_job`. */
   readonly type: ShuttleJobScheduleTriggerByJobV2026R0TypeField =
     'by_job' as ShuttleJobScheduleTriggerByJobV2026R0TypeField;
   /**
-   * The unique identifier of the shuttle job whose run starts this
+   * The unique identifier of the Shuttle job whose run starts this
    * schedule. */
   readonly triggeredByJobId!: string;
   /**
@@ -46,7 +49,7 @@ export interface ShuttleJobScheduleTriggerByJobV2026R0Input {
    * The value will always be `by_job`. */
   readonly type?: ShuttleJobScheduleTriggerByJobV2026R0TypeField;
   /**
-   * The unique identifier of the shuttle job whose run starts this
+   * The unique identifier of the Shuttle job whose run starts this
    * schedule. */
   readonly triggeredByJobId: string;
   /**

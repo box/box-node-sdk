@@ -56,7 +56,7 @@ export interface ShuttleJobV2026R0SourceSystemFieldInput {
 }
 export interface ShuttleJobV2026R0AccountMappingField {
   /**
-   * Whether account mapping is enabled for the shuttle job. */
+   * Whether account mapping is enabled for the Shuttle job. */
   readonly isEnabled: boolean;
   /**
    * The strategy used to resolve permission conflicts. `null` when
@@ -110,23 +110,23 @@ export interface ShuttleJobV2026R0SettingsField {
 }
 export class ShuttleJobV2026R0 {
   /**
-   * The unique identifier for the shuttle job. */
+   * The unique identifier for the Shuttle job. */
   readonly id!: string;
   /**
    * The value will always be `shuttle_job`. */
   readonly type: ShuttleJobV2026R0TypeField =
     'shuttle_job' as ShuttleJobV2026R0TypeField;
   /**
-   * The human-readable name of the shuttle job. */
+   * The human-readable name of the Shuttle job. */
   readonly name!: string;
   /**
-   * An optional free-form comment describing the shuttle job. */
+   * An optional free-form comment describing the Shuttle job. */
   readonly comment?: string | null;
   /**
-   * The type of work the shuttle job performs. */
+   * The type of work the Shuttle job performs. */
   readonly jobType!: ShuttleJobV2026R0JobTypeField;
   /**
-   * The current state of the shuttle job. This is an open string whose set
+   * The current state of the Shuttle job. This is an open string whose set
    * of values is expected to grow; the currently documented values include
    * `created`, `started`, `stopped`, `completed`, `failed`, `invalid`, and
    * `unknown`. Clients should treat any value they do not recognize as
@@ -150,17 +150,17 @@ export class ShuttleJobV2026R0 {
    * change. */
   readonly mappingState!: string;
   /**
-   * The source system the shuttle job migrates content from. */
+   * The source system the Shuttle job migrates content from. */
   readonly sourceSystem!: ShuttleJobV2026R0SourceSystemField;
   /**
    * The account mapping configuration that controls how source identities
    * and permissions are translated into Box. */
   readonly accountMapping?: ShuttleJobV2026R0AccountMappingField;
   /**
-   * A list of free-form tags associated with the shuttle job. */
+   * A list of free-form tags associated with the Shuttle job. */
   readonly tags?: readonly string[];
   /**
-   * The tunable settings that control how the shuttle job runs. */
+   * The tunable settings that control how the Shuttle job runs. */
   readonly settings?: ShuttleJobV2026R0SettingsField;
   readonly rawData?: SerializedData;
   constructor(
@@ -207,22 +207,22 @@ export class ShuttleJobV2026R0 {
 }
 export interface ShuttleJobV2026R0Input {
   /**
-   * The unique identifier for the shuttle job. */
+   * The unique identifier for the Shuttle job. */
   readonly id: string;
   /**
    * The value will always be `shuttle_job`. */
   readonly type?: ShuttleJobV2026R0TypeField;
   /**
-   * The human-readable name of the shuttle job. */
+   * The human-readable name of the Shuttle job. */
   readonly name: string;
   /**
-   * An optional free-form comment describing the shuttle job. */
+   * An optional free-form comment describing the Shuttle job. */
   readonly comment?: string | null;
   /**
-   * The type of work the shuttle job performs. */
+   * The type of work the Shuttle job performs. */
   readonly jobType: ShuttleJobV2026R0JobTypeField;
   /**
-   * The current state of the shuttle job. This is an open string whose set
+   * The current state of the Shuttle job. This is an open string whose set
    * of values is expected to grow; the currently documented values include
    * `created`, `started`, `stopped`, `completed`, `failed`, `invalid`, and
    * `unknown`. Clients should treat any value they do not recognize as
@@ -246,17 +246,17 @@ export interface ShuttleJobV2026R0Input {
    * change. */
   readonly mappingState: string;
   /**
-   * The source system the shuttle job migrates content from. */
+   * The source system the Shuttle job migrates content from. */
   readonly sourceSystem: ShuttleJobV2026R0SourceSystemField;
   /**
    * The account mapping configuration that controls how source identities
    * and permissions are translated into Box. */
   readonly accountMapping?: ShuttleJobV2026R0AccountMappingField;
   /**
-   * A list of free-form tags associated with the shuttle job. */
+   * A list of free-form tags associated with the Shuttle job. */
   readonly tags?: readonly string[];
   /**
-   * The tunable settings that control how the shuttle job runs. */
+   * The tunable settings that control how the Shuttle job runs. */
   readonly settings?: ShuttleJobV2026R0SettingsField;
   readonly rawData?: SerializedData;
 }
@@ -461,7 +461,8 @@ export function deserializeShuttleJobV2026R0AccountMappingField(
   }
   const isEnabled: boolean = val.is_enabled;
   const permissionConflictStrategy:
-    ShuttleJobPermissionConflictStrategyV2026R0 | undefined =
+    | ShuttleJobPermissionConflictStrategyV2026R0
+    | undefined =
     val.permission_conflict_strategy == void 0
       ? void 0
       : deserializeShuttleJobPermissionConflictStrategyV2026R0(

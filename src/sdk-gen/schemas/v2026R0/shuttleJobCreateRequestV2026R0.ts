@@ -10,10 +10,12 @@ import { sdIsString } from '../../serialization/json';
 import { sdIsList } from '../../serialization/json';
 import { sdIsMap } from '../../serialization/json';
 export type ShuttleJobCreateRequestV2026R0JobTypeField =
-  'transfer' | 'analysis' | string;
+  | 'transfer'
+  | 'analysis'
+  | string;
 export interface ShuttleJobCreateRequestV2026R0AccountMappingField {
   /**
-   * Whether account mapping is enabled for the shuttle job. Defaults to
+   * Whether account mapping is enabled for the Shuttle job. Defaults to
    * `false` when `account_mapping` is omitted on create. */
   readonly isEnabled?: boolean;
   /**
@@ -68,19 +70,19 @@ export interface ShuttleJobCreateRequestV2026R0SettingsField {
 }
 export interface ShuttleJobCreateRequestV2026R0 {
   /**
-   * The human-readable name of the shuttle job. */
+   * The human-readable name of the Shuttle job. */
   readonly name: string;
   /**
-   * The type of work the shuttle job performs. */
+   * The type of work the Shuttle job performs. */
   readonly jobType: ShuttleJobCreateRequestV2026R0JobTypeField;
   /**
    * The unique identifier of the source system to migrate from. */
   readonly sourceSystemId: string;
   /**
-   * An optional free-form comment describing the shuttle job. */
+   * An optional free-form comment describing the Shuttle job. */
   readonly comment?: string;
   /**
-   * A list of free-form tags associated with the shuttle job. */
+   * A list of free-form tags associated with the Shuttle job. */
   readonly tags?: readonly string[];
   /**
    * The account mapping configuration that controls how source identities
@@ -88,7 +90,7 @@ export interface ShuttleJobCreateRequestV2026R0 {
    * the job is created with `is_enabled` set to `false`. */
   readonly accountMapping?: ShuttleJobCreateRequestV2026R0AccountMappingField;
   /**
-   * The tunable settings that control how the shuttle job runs. */
+   * The tunable settings that control how the Shuttle job runs. */
   readonly settings?: ShuttleJobCreateRequestV2026R0SettingsField;
   readonly rawData?: SerializedData;
 }
@@ -146,7 +148,8 @@ export function deserializeShuttleJobCreateRequestV2026R0AccountMappingField(
   const isEnabled: undefined | boolean =
     val.is_enabled == void 0 ? void 0 : val.is_enabled;
   const permissionConflictStrategy:
-    ShuttleJobPermissionConflictStrategyV2026R0 | undefined =
+    | ShuttleJobPermissionConflictStrategyV2026R0
+    | undefined =
     val.permission_conflict_strategy == void 0
       ? void 0
       : deserializeShuttleJobPermissionConflictStrategyV2026R0(
@@ -430,7 +433,8 @@ export function deserializeShuttleJobCreateRequestV2026R0(
           }) as readonly any[])
         : [];
   const accountMapping:
-    undefined | ShuttleJobCreateRequestV2026R0AccountMappingField =
+    | undefined
+    | ShuttleJobCreateRequestV2026R0AccountMappingField =
     val.account_mapping == void 0
       ? void 0
       : deserializeShuttleJobCreateRequestV2026R0AccountMappingField(
