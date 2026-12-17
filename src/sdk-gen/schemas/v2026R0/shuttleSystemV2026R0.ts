@@ -11,14 +11,14 @@ export type ShuttleSystemV2026R0StateField =
   'connected' | 'disconnected' | 'unknown' | string;
 export class ShuttleSystemV2026R0 {
   /**
-   * The unique identifier for the shuttle system. */
+   * The unique identifier for the Shuttle system. */
   readonly id!: string;
   /**
    * The value will always be `shuttle_system`. */
   readonly type: ShuttleSystemV2026R0TypeField =
     'shuttle_system' as ShuttleSystemV2026R0TypeField;
   /**
-   * The display name of the shuttle system. */
+   * The display name of the Shuttle system. */
   readonly name!: string;
   /**
    * Identifies the kind of source or destination this system represents, for
@@ -30,7 +30,7 @@ export class ShuttleSystemV2026R0 {
    * A server-computed display label for the system. */
   readonly label?: string;
   /**
-   * The current connection state of the shuttle system. */
+   * The current connection state of the Shuttle system. */
   readonly state!: ShuttleSystemV2026R0StateField;
   readonly rawData?: SerializedData;
   constructor(
@@ -62,13 +62,13 @@ export class ShuttleSystemV2026R0 {
 }
 export interface ShuttleSystemV2026R0Input {
   /**
-   * The unique identifier for the shuttle system. */
+   * The unique identifier for the Shuttle system. */
   readonly id: string;
   /**
    * The value will always be `shuttle_system`. */
   readonly type?: ShuttleSystemV2026R0TypeField;
   /**
-   * The display name of the shuttle system. */
+   * The display name of the Shuttle system. */
   readonly name: string;
   /**
    * Identifies the kind of source or destination this system represents, for
@@ -80,7 +80,7 @@ export interface ShuttleSystemV2026R0Input {
    * A server-computed display label for the system. */
   readonly label?: string;
   /**
-   * The current connection state of the shuttle system. */
+   * The current connection state of the Shuttle system. */
   readonly state: ShuttleSystemV2026R0StateField;
   readonly rawData?: SerializedData;
 }

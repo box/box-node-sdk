@@ -8,7 +8,7 @@ import { sdIsList } from '../../serialization/json';
 import { sdIsMap } from '../../serialization/json';
 export interface ShuttlePathMappingImportCreateRequestV2026R0 {
   /**
-   * The unique identifier of the shuttle job whose path mappings are
+   * The unique identifier of the Shuttle job whose path mappings are
    * replaced. */
   readonly jobId: string;
   /**
