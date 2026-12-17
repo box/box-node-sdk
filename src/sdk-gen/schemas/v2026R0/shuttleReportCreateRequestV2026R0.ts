@@ -16,7 +16,7 @@ export type ShuttleReportCreateRequestV2026R0UsersScopeField =
   | string;
 export interface ShuttleReportCreateRequestV2026R0 {
   /**
-   * The unique identifier of the shuttle run to generate a report for. */
+   * The unique identifier of the Shuttle run to generate a report for. */
   readonly runId: string;
   /**
    * The output file format of the report. */

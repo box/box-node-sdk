@@ -11,7 +11,7 @@ import { sdIsList } from '../../serialization/json';
 import { sdIsMap } from '../../serialization/json';
 export interface ShuttlePathEntriesV2026R0 {
   /**
-   * A list of shuttle path entries. */
+   * A list of Shuttle path entries. */
   readonly entries: readonly ShuttlePathEntryV2026R0[];
   /**
    * The limit that was used for these entries. This will be the same as the

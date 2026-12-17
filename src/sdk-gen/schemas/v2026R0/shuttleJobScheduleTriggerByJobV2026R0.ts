@@ -18,7 +18,7 @@ export class ShuttleJobScheduleTriggerByJobV2026R0 {
   readonly type: ShuttleJobScheduleTriggerByJobV2026R0TypeField =
     'by_job' as ShuttleJobScheduleTriggerByJobV2026R0TypeField;
   /**
-   * The unique identifier of the shuttle job whose run starts this
+   * The unique identifier of the Shuttle job whose run starts this
    * schedule. */
   readonly triggeredByJobId!: string;
   /**
@@ -49,7 +49,7 @@ export interface ShuttleJobScheduleTriggerByJobV2026R0Input {
    * The value will always be `by_job`. */
   readonly type?: ShuttleJobScheduleTriggerByJobV2026R0TypeField;
   /**
-   * The unique identifier of the shuttle job whose run starts this
+   * The unique identifier of the Shuttle job whose run starts this
    * schedule. */
   readonly triggeredByJobId: string;
   /**

@@ -11,7 +11,7 @@ import { sdIsList } from '../../serialization/json';
 import { sdIsMap } from '../../serialization/json';
 export interface ShuttleSubjectMappingCreateRequestV2026R0 {
   /**
-   * The unique identifier of the shuttle job this mapping belongs to. */
+   * The unique identifier of the Shuttle job this mapping belongs to. */
   readonly jobId: string;
   /**
    * The unique identifier of the discovered subject to map. */

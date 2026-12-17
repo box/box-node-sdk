@@ -8,7 +8,7 @@ import { sdIsList } from '../../serialization/json';
 import { sdIsMap } from '../../serialization/json';
 export interface ShuttleSystemUpdateRequestV2026R0 {
   /**
-   * The updated display name for the shuttle system. */
+   * The updated display name for the Shuttle system. */
   readonly name?: string;
   readonly rawData?: SerializedData;
 }

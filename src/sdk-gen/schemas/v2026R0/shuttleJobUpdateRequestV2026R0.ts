@@ -11,7 +11,7 @@ import { sdIsList } from '../../serialization/json';
 import { sdIsMap } from '../../serialization/json';
 export interface ShuttleJobUpdateRequestV2026R0AccountMappingField {
   /**
-   * Whether account mapping is enabled for the shuttle job. */
+   * Whether account mapping is enabled for the Shuttle job. */
   readonly isEnabled?: boolean;
   /**
    * The strategy used to resolve permission conflicts. `null` when
@@ -65,20 +65,20 @@ export interface ShuttleJobUpdateRequestV2026R0SettingsField {
 }
 export interface ShuttleJobUpdateRequestV2026R0 {
   /**
-   * The human-readable name of the shuttle job. */
+   * The human-readable name of the Shuttle job. */
   readonly name?: string;
   /**
-   * An optional free-form comment describing the shuttle job. */
+   * An optional free-form comment describing the Shuttle job. */
   readonly comment?: string | null;
   /**
-   * A list of free-form tags associated with the shuttle job. */
+   * A list of free-form tags associated with the Shuttle job. */
   readonly tags?: readonly string[];
   /**
    * The account mapping configuration that controls how source identities
    * and permissions are translated into Box. */
   readonly accountMapping?: ShuttleJobUpdateRequestV2026R0AccountMappingField;
   /**
-   * The tunable settings that control how the shuttle job runs. */
+   * The tunable settings that control how the Shuttle job runs. */
   readonly settings?: ShuttleJobUpdateRequestV2026R0SettingsField;
   readonly rawData?: SerializedData;
 }

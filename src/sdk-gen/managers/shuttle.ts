@@ -1694,7 +1694,7 @@ export interface CreateShuttleJobPrepareMigrationV2026R0HeadersInput {
 }
 export interface GetShuttleRunsV2026R0QueryParams {
   /**
-   * The unique identifier of the shuttle job whose runs to list. */
+   * The unique identifier of the Shuttle job whose runs to list. */
   readonly jobId: string;
   /**
    * Defines the position marker at which to begin returning results. This is
@@ -1777,7 +1777,7 @@ export interface GetShuttleRunByIdV2026R0HeadersInput {
 }
 export interface GetShuttleJobSchedulesV2026R0QueryParams {
   /**
-   * The unique identifier of the shuttle job whose schedules to list. */
+   * The unique identifier of the Shuttle job whose schedules to list. */
   readonly jobId: string;
   /**
    * Defines the position marker at which to begin returning results. This is
@@ -1991,7 +1991,7 @@ export interface DeleteShuttleJobScheduleByIdV2026R0HeadersInput {
 }
 export interface GetShuttlePathMappingsV2026R0QueryParams {
   /**
-   * The unique identifier of the shuttle job whose path mappings to list. */
+   * The unique identifier of the Shuttle job whose path mappings to list. */
   readonly jobId: string;
   /**
    * Defines the position marker at which to begin returning results. This is
@@ -2285,7 +2285,7 @@ export interface CreateShuttleSubjectMappingImportV2026R0HeadersInput {
 }
 export interface GetShuttleSubjectMappingsV2026R0QueryParams {
   /**
-   * The unique identifier of the shuttle job whose subject mappings to list. */
+   * The unique identifier of the Shuttle job whose subject mappings to list. */
   readonly jobId: string;
   /**
    * Defines the position marker at which to begin returning results. This is
@@ -2499,7 +2499,7 @@ export interface DeleteShuttleSubjectMappingByIdV2026R0HeadersInput {
 }
 export interface GetShuttleDiscoveredSubjectsV2026R0QueryParams {
   /**
-   * The unique identifier of the shuttle job whose discovered subjects to list. */
+   * The unique identifier of the Shuttle job whose discovered subjects to list. */
   readonly jobId: string;
   /**
    * Defines the position marker at which to begin returning results. This is
@@ -2557,7 +2557,7 @@ export type GetShuttlePathEntriesV2026R0QueryParamsSideField =
   | string;
 export interface GetShuttlePathEntriesV2026R0QueryParams {
   /**
-   * The unique identifier of the shuttle job whose path entries to list. */
+   * The unique identifier of the Shuttle job whose path entries to list. */
   readonly jobId: string;
   /**
    * The side of the migration to browse. */
@@ -2625,7 +2625,7 @@ export interface GetShuttlePathEntriesV2026R0HeadersInput {
 }
 export interface GetShuttleMappingErrorsV2026R0QueryParams {
   /**
-   * The unique identifier of the shuttle job whose mapping errors to list. */
+   * The unique identifier of the Shuttle job whose mapping errors to list. */
   readonly jobId: string;
   /**
    * Defines the position marker at which to begin returning results. This is
@@ -2679,7 +2679,7 @@ export interface GetShuttleMappingErrorsV2026R0HeadersInput {
 }
 export interface GetShuttleReportsV2026R0QueryParams {
   /**
-   * The unique identifier of the shuttle run whose reports to list. */
+   * The unique identifier of the Shuttle run whose reports to list. */
   readonly runId: string;
   /**
    * Defines the position marker at which to begin returning results. This is
@@ -2859,7 +2859,7 @@ export class ShuttleManager {
     }
   }
   /**
-   * Returns a paginated list of shuttle systems accessible to the
+   * Returns a paginated list of Shuttle systems accessible to the
    * authenticated user.
    * @param {GetShuttleSystemsV2026R0QueryParams} queryParams Query parameters of getShuttleSystemsV2026R0 method
    * @param {GetShuttleSystemsV2026R0HeadersInput} headersInput Headers of getShuttleSystemsV2026R0 method
@@ -2912,7 +2912,7 @@ export class ShuttleManager {
     };
   }
   /**
-   * Creates a new shuttle system. Only Windows agent systems can be created
+   * Creates a new Shuttle system. Only Windows agent systems can be created
    * through the public API; other system types must be configured through the
    * Shuttle application.
    * @param {ShuttleSystemCreateRequestV2026R0Input} requestBodyInput Request body of createShuttleSystemV2026R0 method
@@ -2964,9 +2964,9 @@ export class ShuttleManager {
     };
   }
   /**
-     * Returns details for a single shuttle system identified by its ID,
+     * Returns details for a single Shuttle system identified by its ID,
      * including its type and connection state.
-     * @param {string} shuttleSystemId The unique identifier for the shuttle system.
+     * @param {string} shuttleSystemId The unique identifier for the Shuttle system.
     Example: "6a315c0754833bfc5df067bf"
      * @param {GetShuttleSystemByIdV2026R0OptionalsInput} optionalsInput
      * @returns {Promise<ShuttleSystemV2026R0>}
@@ -3010,9 +3010,9 @@ export class ShuttleManager {
     };
   }
   /**
-     * Updates the mutable properties of an existing shuttle system identified by
+     * Updates the mutable properties of an existing Shuttle system identified by
      * its ID. Only the fields supplied in the request body are changed.
-     * @param {string} shuttleSystemId The unique identifier for the shuttle system.
+     * @param {string} shuttleSystemId The unique identifier for the Shuttle system.
     Example: "6a315c0754833bfc5df067bf"
      * @param {ShuttleSystemUpdateRequestV2026R0} requestBody Request body of updateShuttleSystemByIdV2026R0 method
      * @param {UpdateShuttleSystemByIdV2026R0OptionalsInput} optionalsInput
@@ -3060,9 +3060,9 @@ export class ShuttleManager {
     };
   }
   /**
-     * Permanently deletes the shuttle system identified by its ID. This does not
+     * Permanently deletes the Shuttle system identified by its ID. This does not
      * affect content that has already been migrated.
-     * @param {string} shuttleSystemId The unique identifier for the shuttle system.
+     * @param {string} shuttleSystemId The unique identifier for the Shuttle system.
     Example: "6a315c0754833bfc5df067bf"
      * @param {DeleteShuttleSystemByIdV2026R0OptionalsInput} optionalsInput
      * @returns {Promise<undefined>}
@@ -3103,10 +3103,10 @@ export class ShuttleManager {
     return void 0;
   }
   /**
-     * Issues a new installation token for the Windows shuttle system identified
+     * Issues a new installation token for the Windows Shuttle system identified
      * by its ID. Paste the returned token into the Windows agent installer to
      * register the agent with this system.
-     * @param {string} shuttleSystemId The unique identifier for the shuttle system.
+     * @param {string} shuttleSystemId The unique identifier for the Shuttle system.
     Example: "6a315c0754833bfc5df067bf"
      * @param {CreateShuttleSystemIssueRegistrationTokenV2026R0OptionalsInput} optionalsInput
      * @returns {Promise<ShuttleAgentCredentialsV2026R0>}
@@ -3151,7 +3151,7 @@ export class ShuttleManager {
     };
   }
   /**
-   * Returns a paginated list of shuttle jobs accessible to the authenticated
+   * Returns a paginated list of Shuttle jobs accessible to the authenticated
    * user.
    * @param {GetShuttleJobsV2026R0QueryParams} queryParams Query parameters of getShuttleJobsV2026R0 method
    * @param {GetShuttleJobsV2026R0HeadersInput} headersInput Headers of getShuttleJobsV2026R0 method
@@ -3204,7 +3204,7 @@ export class ShuttleManager {
     };
   }
   /**
-   * Creates a new shuttle job that describes a migration from the given source
+   * Creates a new Shuttle job that describes a migration from the given source
    * system into Box.
    * @param {ShuttleJobCreateRequestV2026R0} requestBody Request body of createShuttleJobV2026R0 method
    * @param {CreateShuttleJobV2026R0OptionalsInput} optionalsInput
@@ -3250,9 +3250,9 @@ export class ShuttleManager {
     };
   }
   /**
-     * Returns details for a single shuttle job identified by its ID, including
+     * Returns details for a single Shuttle job identified by its ID, including
      * its current state, mapping-preparation state, and configured source system.
-     * @param {string} shuttleJobId The unique identifier for the shuttle job.
+     * @param {string} shuttleJobId The unique identifier for the Shuttle job.
     Example: "6a3ba68e810d9156194530a1"
      * @param {GetShuttleJobByIdV2026R0OptionalsInput} optionalsInput
      * @returns {Promise<ShuttleJobV2026R0>}
@@ -3296,9 +3296,9 @@ export class ShuttleManager {
     };
   }
   /**
-     * Updates the mutable properties of an existing shuttle job identified by its
+     * Updates the mutable properties of an existing Shuttle job identified by its
      * ID. Only the fields supplied in the request body are changed.
-     * @param {string} shuttleJobId The unique identifier for the shuttle job.
+     * @param {string} shuttleJobId The unique identifier for the Shuttle job.
     Example: "6a3ba68e810d9156194530a1"
      * @param {ShuttleJobUpdateRequestV2026R0} requestBody Request body of updateShuttleJobByIdV2026R0 method
      * @param {UpdateShuttleJobByIdV2026R0OptionalsInput} optionalsInput
@@ -3346,9 +3346,9 @@ export class ShuttleManager {
     };
   }
   /**
-     * Permanently deletes the shuttle job identified by its ID. This does not
+     * Permanently deletes the Shuttle job identified by its ID. This does not
      * affect content that has already been migrated.
-     * @param {string} shuttleJobId The unique identifier for the shuttle job.
+     * @param {string} shuttleJobId The unique identifier for the Shuttle job.
     Example: "6a3ba68e810d9156194530a1"
      * @param {DeleteShuttleJobByIdV2026R0OptionalsInput} optionalsInput
      * @returns {Promise<undefined>}
@@ -3391,7 +3391,7 @@ export class ShuttleManager {
   /**
      * Starts the job in the given mode. When no body is provided the job runs in
      * simulation mode.
-     * @param {string} shuttleJobId The unique identifier for the shuttle job.
+     * @param {string} shuttleJobId The unique identifier for the Shuttle job.
     Example: "6a3ba68e810d9156194530a1"
      * @param {CreateShuttleJobStartV2026R0OptionalsInput} optionalsInput
      * @returns {Promise<undefined>}
@@ -3439,10 +3439,10 @@ export class ShuttleManager {
     return void 0;
   }
   /**
-     * Stops a running shuttle job identified by its ID. Any work already in
+     * Stops a running Shuttle job identified by its ID. Any work already in
      * progress is allowed to finish before the job transitions to a stopped
      * state.
-     * @param {string} shuttleJobId The unique identifier for the shuttle job.
+     * @param {string} shuttleJobId The unique identifier for the Shuttle job.
     Example: "6a3ba68e810d9156194530a1"
      * @param {CreateShuttleJobStopV2026R0OptionalsInput} optionalsInput
      * @returns {Promise<undefined>}
@@ -3486,7 +3486,7 @@ export class ShuttleManager {
   /**
      * Validates the configured account and path mappings before a transfer. Only
      * relevant when account mapping is enabled.
-     * @param {string} shuttleJobId The unique identifier for the shuttle job.
+     * @param {string} shuttleJobId The unique identifier for the Shuttle job.
     Example: "6a3ba68e810d9156194530a1"
      * @param {CreateShuttleJobPrepareMigrationV2026R0OptionalsInput} optionalsInput
      * @returns {Promise<undefined>}
@@ -3528,7 +3528,7 @@ export class ShuttleManager {
     return void 0;
   }
   /**
-   * Returns a paginated list of runs for the shuttle job identified by
+   * Returns a paginated list of runs for the Shuttle job identified by
    * `job_id`.
    * @param {GetShuttleRunsV2026R0QueryParams} queryParams Query parameters of getShuttleRunsV2026R0 method
    * @param {GetShuttleRunsV2026R0OptionalsInput} optionalsInput
@@ -3580,9 +3580,9 @@ export class ShuttleManager {
     };
   }
   /**
-     * Returns details for a single shuttle run identified by its ID, including
+     * Returns details for a single Shuttle run identified by its ID, including
      * its mode, state, timing, and transfer statistics.
-     * @param {string} shuttleRunId The unique identifier for the shuttle run, in the form
+     * @param {string} shuttleRunId The unique identifier for the Shuttle run, in the form
     `{job_id}:{run_number}`.
     Example: "6a3ba68e810d9156194530a1:42"
      * @param {GetShuttleRunByIdV2026R0OptionalsInput} optionalsInput
@@ -3627,7 +3627,7 @@ export class ShuttleManager {
     };
   }
   /**
-   * Returns a paginated list of schedules for the shuttle job identified by
+   * Returns a paginated list of schedules for the Shuttle job identified by
    * `job_id`.
    * @param {GetShuttleJobSchedulesV2026R0QueryParams} queryParams Query parameters of getShuttleJobSchedulesV2026R0 method
    * @param {GetShuttleJobSchedulesV2026R0OptionalsInput} optionalsInput
@@ -3679,7 +3679,7 @@ export class ShuttleManager {
     };
   }
   /**
-   * Creates a schedule that starts runs of the shuttle job identified by
+   * Creates a schedule that starts runs of the Shuttle job identified by
    * `job_id`. The schedule starts a run either at a wall-clock time or after
    * another job's run meets a condition. Schedules cannot start a run in
    * `scan` mode.
@@ -3727,8 +3727,8 @@ export class ShuttleManager {
     };
   }
   /**
-     * Retrieves the shuttle job schedule identified by its ID.
-     * @param {string} shuttleJobScheduleId The unique identifier for the shuttle job schedule.
+     * Retrieves the Shuttle job schedule identified by its ID.
+     * @param {string} shuttleJobScheduleId The unique identifier for the Shuttle job schedule.
     Example: "7c1ba68e810d9156194530b2"
      * @param {GetShuttleJobScheduleByIdV2026R0OptionalsInput} optionalsInput
      * @returns {Promise<ShuttleJobScheduleV2026R0>}
@@ -3772,10 +3772,10 @@ export class ShuttleManager {
     };
   }
   /**
-     * Updates the mutable properties of an existing shuttle job schedule
+     * Updates the mutable properties of an existing Shuttle job schedule
      * identified by its ID. Only the fields supplied in the request body are
      * changed. The owning job cannot be changed.
-     * @param {string} shuttleJobScheduleId The unique identifier for the shuttle job schedule.
+     * @param {string} shuttleJobScheduleId The unique identifier for the Shuttle job schedule.
     Example: "7c1ba68e810d9156194530b2"
      * @param {ShuttleJobScheduleUpdateRequestV2026R0} requestBody Request body of updateShuttleJobScheduleByIdV2026R0 method
      * @param {UpdateShuttleJobScheduleByIdV2026R0OptionalsInput} optionalsInput
@@ -3823,9 +3823,9 @@ export class ShuttleManager {
     };
   }
   /**
-     * Permanently deletes the shuttle job schedule identified by its ID. This
+     * Permanently deletes the Shuttle job schedule identified by its ID. This
      * does not affect runs that have already started.
-     * @param {string} shuttleJobScheduleId The unique identifier for the shuttle job schedule.
+     * @param {string} shuttleJobScheduleId The unique identifier for the Shuttle job schedule.
     Example: "7c1ba68e810d9156194530b2"
      * @param {DeleteShuttleJobScheduleByIdV2026R0OptionalsInput} optionalsInput
      * @returns {Promise<undefined>}
@@ -3866,7 +3866,7 @@ export class ShuttleManager {
     return void 0;
   }
   /**
-   * Returns a paginated list of path mappings for the shuttle job identified
+   * Returns a paginated list of path mappings for the Shuttle job identified
    * by `job_id`.
    * @param {GetShuttlePathMappingsV2026R0QueryParams} queryParams Query parameters of getShuttlePathMappingsV2026R0 method
    * @param {GetShuttlePathMappingsV2026R0OptionalsInput} optionalsInput
@@ -3919,7 +3919,7 @@ export class ShuttleManager {
   }
   /**
    * Creates a path mapping that connects a source location on the migrated
-   * system to a destination in Box for the given shuttle job.
+   * system to a destination in Box for the given Shuttle job.
    * @param {ShuttlePathMappingCreateRequestV2026R0} requestBody Request body of createShuttlePathMappingV2026R0 method
    * @param {CreateShuttlePathMappingV2026R0OptionalsInput} optionalsInput
    * @returns {Promise<ShuttlePathMappingV2026R0>}
@@ -3964,9 +3964,9 @@ export class ShuttleManager {
     };
   }
   /**
-     * Returns details for a single shuttle path mapping identified by its ID,
+     * Returns details for a single Shuttle path mapping identified by its ID,
      * including the source location and destination, if any.
-     * @param {string} shuttlePathMappingId The unique identifier for the shuttle path mapping.
+     * @param {string} shuttlePathMappingId The unique identifier for the Shuttle path mapping.
     Example: "6a3ba7a24ea17bc9461eeacd"
      * @param {GetShuttlePathMappingByIdV2026R0OptionalsInput} optionalsInput
      * @returns {Promise<ShuttlePathMappingV2026R0>}
@@ -4010,10 +4010,10 @@ export class ShuttleManager {
     };
   }
   /**
-     * Updates the mutable properties of an existing shuttle path mapping
+     * Updates the mutable properties of an existing Shuttle path mapping
      * identified by its ID. Only the fields supplied in the request body are
      * changed.
-     * @param {string} shuttlePathMappingId The unique identifier for the shuttle path mapping.
+     * @param {string} shuttlePathMappingId The unique identifier for the Shuttle path mapping.
     Example: "6a3ba7a24ea17bc9461eeacd"
      * @param {ShuttlePathMappingUpdateRequestV2026R0} requestBody Request body of updateShuttlePathMappingByIdV2026R0 method
      * @param {UpdateShuttlePathMappingByIdV2026R0OptionalsInput} optionalsInput
@@ -4061,9 +4061,9 @@ export class ShuttleManager {
     };
   }
   /**
-     * Permanently deletes the shuttle path mapping identified by its ID. This
+     * Permanently deletes the Shuttle path mapping identified by its ID. This
      * does not affect content that has already been migrated.
-     * @param {string} shuttlePathMappingId The unique identifier for the shuttle path mapping.
+     * @param {string} shuttlePathMappingId The unique identifier for the Shuttle path mapping.
     Example: "6a3ba7a24ea17bc9461eeacd"
      * @param {DeleteShuttlePathMappingByIdV2026R0OptionalsInput} optionalsInput
      * @returns {Promise<undefined>}
@@ -4234,7 +4234,7 @@ export class ShuttleManager {
     return void 0;
   }
   /**
-   * Returns a paginated list of subject mappings for the shuttle job identified
+   * Returns a paginated list of subject mappings for the Shuttle job identified
    * by `job_id`.
    * @param {GetShuttleSubjectMappingsV2026R0QueryParams} queryParams Query parameters of getShuttleSubjectMappingsV2026R0 method
    * @param {GetShuttleSubjectMappingsV2026R0OptionalsInput} optionalsInput
@@ -4287,7 +4287,7 @@ export class ShuttleManager {
   }
   /**
    * Creates a subject mapping that connects a discovered source subject to a
-   * Box user or group for the given shuttle job.
+   * Box user or group for the given Shuttle job.
    * @param {ShuttleSubjectMappingCreateRequestV2026R0} requestBody Request body of createShuttleSubjectMappingV2026R0 method
    * @param {CreateShuttleSubjectMappingV2026R0OptionalsInput} optionalsInput
    * @returns {Promise<ShuttleSubjectMappingV2026R0>}
@@ -4332,9 +4332,9 @@ export class ShuttleManager {
     };
   }
   /**
-     * Returns details for a single shuttle subject mapping identified by its ID,
+     * Returns details for a single Shuttle subject mapping identified by its ID,
      * including the source subject and Box target, if any.
-     * @param {string} shuttleSubjectMappingId The unique identifier for the shuttle subject mapping.
+     * @param {string} shuttleSubjectMappingId The unique identifier for the Shuttle subject mapping.
     Example: "6a3ba7b12ea17bc9461eeace"
      * @param {GetShuttleSubjectMappingByIdV2026R0OptionalsInput} optionalsInput
      * @returns {Promise<ShuttleSubjectMappingV2026R0>}
@@ -4378,10 +4378,10 @@ export class ShuttleManager {
     };
   }
   /**
-     * Updates the mutable properties of an existing shuttle subject mapping
+     * Updates the mutable properties of an existing Shuttle subject mapping
      * identified by its ID. Only the fields supplied in the request body are
      * changed.
-     * @param {string} shuttleSubjectMappingId The unique identifier for the shuttle subject mapping.
+     * @param {string} shuttleSubjectMappingId The unique identifier for the Shuttle subject mapping.
     Example: "6a3ba7b12ea17bc9461eeace"
      * @param {ShuttleSubjectMappingUpdateRequestV2026R0} requestBody Request body of updateShuttleSubjectMappingByIdV2026R0 method
      * @param {UpdateShuttleSubjectMappingByIdV2026R0OptionalsInput} optionalsInput
@@ -4429,8 +4429,8 @@ export class ShuttleManager {
     };
   }
   /**
-     * Permanently deletes the shuttle subject mapping identified by its ID.
-     * @param {string} shuttleSubjectMappingId The unique identifier for the shuttle subject mapping.
+     * Permanently deletes the Shuttle subject mapping identified by its ID.
+     * @param {string} shuttleSubjectMappingId The unique identifier for the Shuttle subject mapping.
     Example: "6a3ba7b12ea17bc9461eeace"
      * @param {DeleteShuttleSubjectMappingByIdV2026R0OptionalsInput} optionalsInput
      * @returns {Promise<undefined>}
@@ -4472,7 +4472,7 @@ export class ShuttleManager {
   }
   /**
    * Returns a paginated list of subjects discovered on the source system for
-   * the shuttle job identified by `job_id`.
+   * the Shuttle job identified by `job_id`.
    * @param {GetShuttleDiscoveredSubjectsV2026R0QueryParams} queryParams Query parameters of getShuttleDiscoveredSubjectsV2026R0 method
    * @param {GetShuttleDiscoveredSubjectsV2026R0OptionalsInput} optionalsInput
    * @returns {Promise<ShuttleDiscoveredSubjectsV2026R0>}
@@ -4523,7 +4523,7 @@ export class ShuttleManager {
     };
   }
   /**
-   * Returns a paginated list of source or target path entries for a shuttle
+   * Returns a paginated list of source or target path entries for a Shuttle
    * job. Call with only `job_id` and `side` to list the roots, then browse one
    * level at a time using `path`, `path_id`, or both. Each entry includes
    * `path`, `path_id`, `is_directory`, and a `scope` object (`account` or
@@ -4583,7 +4583,7 @@ export class ShuttleManager {
     };
   }
   /**
-   * Returns a paginated list of mapping errors for a shuttle job. Only the latest
+   * Returns a paginated list of mapping errors for a Shuttle job. Only the latest
    * record for each error is returned. The revision field identifies the mapping
    * revision in which that error was generated.
    * @param {GetShuttleMappingErrorsV2026R0QueryParams} queryParams Query parameters of getShuttleMappingErrorsV2026R0 method
@@ -4636,7 +4636,7 @@ export class ShuttleManager {
     };
   }
   /**
-   * Returns a paginated list of reports generated for the shuttle run
+   * Returns a paginated list of reports generated for the Shuttle run
    * identified by `run_id`.
    * @param {GetShuttleReportsV2026R0QueryParams} queryParams Query parameters of getShuttleReportsV2026R0 method
    * @param {GetShuttleReportsV2026R0OptionalsInput} optionalsInput
@@ -4688,7 +4688,7 @@ export class ShuttleManager {
     };
   }
   /**
-   * Requests asynchronous generation of a report for a shuttle run. The
+   * Requests asynchronous generation of a report for a Shuttle run. The
    * report is returned immediately in `pending` or `processing` status.
    * Poll `GET /shuttle_reports/{shuttle_report_id}` while `status` is
    * `pending` or `processing`. Stop when `status` is `complete`, `failed`,
@@ -4738,10 +4738,10 @@ export class ShuttleManager {
     };
   }
   /**
-     * Returns details for a single shuttle report identified by its ID,
+     * Returns details for a single Shuttle report identified by its ID,
      * including generation status and, once generation finishes, the Box
      * output reference.
-     * @param {string} shuttleReportId The unique identifier for the shuttle report.
+     * @param {string} shuttleReportId The unique identifier for the Shuttle report.
     Example: "6a3ba8d14f2c91e8370b4d12"
      * @param {GetShuttleReportByIdV2026R0OptionalsInput} optionalsInput
      * @returns {Promise<ShuttleReportV2026R0>}

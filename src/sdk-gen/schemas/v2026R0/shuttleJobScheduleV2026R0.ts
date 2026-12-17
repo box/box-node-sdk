@@ -27,14 +27,14 @@ export type ShuttleJobScheduleV2026R0RunModeField =
   | string;
 export class ShuttleJobScheduleV2026R0 {
   /**
-   * The unique identifier for the shuttle job schedule. */
+   * The unique identifier for the Shuttle job schedule. */
   readonly id!: string;
   /**
    * The value will always be `shuttle_job_schedule`. */
   readonly type: ShuttleJobScheduleV2026R0TypeField =
     'shuttle_job_schedule' as ShuttleJobScheduleV2026R0TypeField;
   /**
-   * The unique identifier of the shuttle job this schedule belongs to. */
+   * The unique identifier of the Shuttle job this schedule belongs to. */
   readonly jobId!: string;
   /**
    * Whether the schedule is active. */
@@ -87,13 +87,13 @@ export class ShuttleJobScheduleV2026R0 {
 }
 export interface ShuttleJobScheduleV2026R0Input {
   /**
-   * The unique identifier for the shuttle job schedule. */
+   * The unique identifier for the Shuttle job schedule. */
   readonly id: string;
   /**
    * The value will always be `shuttle_job_schedule`. */
   readonly type?: ShuttleJobScheduleV2026R0TypeField;
   /**
-   * The unique identifier of the shuttle job this schedule belongs to. */
+   * The unique identifier of the Shuttle job this schedule belongs to. */
   readonly jobId: string;
   /**
    * Whether the schedule is active. */
