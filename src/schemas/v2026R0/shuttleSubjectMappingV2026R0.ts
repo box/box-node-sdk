@@ -15,14 +15,14 @@ import { sdIsMap } from '../../serialization/json';
 export type ShuttleSubjectMappingV2026R0TypeField = 'shuttle_subject_mapping';
 export class ShuttleSubjectMappingV2026R0 {
   /**
-   * The unique identifier for the shuttle subject mapping. */
+   * The unique identifier for the Shuttle subject mapping. */
   readonly id!: string;
   /**
    * The value will always be `shuttle_subject_mapping`. */
   readonly type: ShuttleSubjectMappingV2026R0TypeField =
     'shuttle_subject_mapping' as ShuttleSubjectMappingV2026R0TypeField;
   /**
-   * The unique identifier of the shuttle job this mapping belongs to. */
+   * The unique identifier of the Shuttle job this mapping belongs to. */
   readonly jobId!: string;
   /**
    * The unique identifier of the discovered subject this mapping applies to.
@@ -76,13 +76,13 @@ export class ShuttleSubjectMappingV2026R0 {
 }
 export interface ShuttleSubjectMappingV2026R0Input {
   /**
-   * The unique identifier for the shuttle subject mapping. */
+   * The unique identifier for the Shuttle subject mapping. */
   readonly id: string;
   /**
    * The value will always be `shuttle_subject_mapping`. */
   readonly type?: ShuttleSubjectMappingV2026R0TypeField;
   /**
-   * The unique identifier of the shuttle job this mapping belongs to. */
+   * The unique identifier of the Shuttle job this mapping belongs to. */
   readonly jobId: string;
   /**
    * The unique identifier of the discovered subject this mapping applies to.

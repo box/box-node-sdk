@@ -30,7 +30,7 @@ export interface ShuttleRunV2026R0StatsField {
 }
 export class ShuttleRunV2026R0 {
   /**
-   * The unique identifier for the shuttle run, in the form
+   * The unique identifier for the Shuttle run, in the form
    * `{job_id}:{run_number}`. */
   readonly id!: string;
   /**
@@ -38,7 +38,7 @@ export class ShuttleRunV2026R0 {
   readonly type: ShuttleRunV2026R0TypeField =
     'shuttle_run' as ShuttleRunV2026R0TypeField;
   /**
-   * The unique identifier of the shuttle job this run belongs to. */
+   * The unique identifier of the Shuttle job this run belongs to. */
   readonly jobId!: string;
   /**
    * The mode the run was started in. This is an open string whose set of
@@ -47,7 +47,7 @@ export class ShuttleRunV2026R0 {
    * should treat any value they do not recognize as `unknown`. */
   readonly runMode!: string;
   /**
-   * The current state of the shuttle run. This is an open string whose set
+   * The current state of the Shuttle run. This is an open string whose set
    * of values is expected to grow; the currently documented values include
    * `running`, `stopping`, `completed`, `completed_with_errors`, `stopped`,
    * `failed`, `timed_out`, and `unknown`. Clients should treat any value
@@ -123,14 +123,14 @@ export class ShuttleRunV2026R0 {
 }
 export interface ShuttleRunV2026R0Input {
   /**
-   * The unique identifier for the shuttle run, in the form
+   * The unique identifier for the Shuttle run, in the form
    * `{job_id}:{run_number}`. */
   readonly id: string;
   /**
    * The value will always be `shuttle_run`. */
   readonly type?: ShuttleRunV2026R0TypeField;
   /**
-   * The unique identifier of the shuttle job this run belongs to. */
+   * The unique identifier of the Shuttle job this run belongs to. */
   readonly jobId: string;
   /**
    * The mode the run was started in. This is an open string whose set of
@@ -139,7 +139,7 @@ export interface ShuttleRunV2026R0Input {
    * should treat any value they do not recognize as `unknown`. */
   readonly runMode: string;
   /**
-   * The current state of the shuttle run. This is an open string whose set
+   * The current state of the Shuttle run. This is an open string whose set
    * of values is expected to grow; the currently documented values include
    * `running`, `stopping`, `completed`, `completed_with_errors`, `stopped`,
    * `failed`, `timed_out`, and `unknown`. Clients should treat any value

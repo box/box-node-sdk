@@ -23,7 +23,7 @@ export class ShuttleDiscoveredSubjectV2026R0 {
   readonly type: ShuttleDiscoveredSubjectV2026R0TypeField =
     'shuttle_discovered_subject' as ShuttleDiscoveredSubjectV2026R0TypeField;
   /**
-   * The unique identifier of the shuttle job this subject belongs to. */
+   * The unique identifier of the Shuttle job this subject belongs to. */
   readonly jobId!: string;
   /**
    * The scan revision this discovered subject belongs to. */
@@ -69,7 +69,7 @@ export interface ShuttleDiscoveredSubjectV2026R0Input {
    * The value will always be `shuttle_discovered_subject`. */
   readonly type?: ShuttleDiscoveredSubjectV2026R0TypeField;
   /**
-   * The unique identifier of the shuttle job this subject belongs to. */
+   * The unique identifier of the Shuttle job this subject belongs to. */
   readonly jobId: string;
   /**
    * The scan revision this discovered subject belongs to. */
