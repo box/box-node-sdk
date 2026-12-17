@@ -16,7 +16,7 @@ export class ShuttleMappingErrorV2026R0 {
   readonly type: ShuttleMappingErrorV2026R0TypeField =
     'shuttle_mapping_error' as ShuttleMappingErrorV2026R0TypeField;
   /**
-   * The unique identifier of the shuttle job this error belongs to. */
+   * The unique identifier of the Shuttle job this error belongs to. */
   readonly jobId!: string;
   /**
    * The mapping revision this error belongs to. */
@@ -70,7 +70,7 @@ export interface ShuttleMappingErrorV2026R0Input {
    * The value will always be `shuttle_mapping_error`. */
   readonly type?: ShuttleMappingErrorV2026R0TypeField;
   /**
-   * The unique identifier of the shuttle job this error belongs to. */
+   * The unique identifier of the Shuttle job this error belongs to. */
   readonly jobId: string;
   /**
    * The mapping revision this error belongs to. */

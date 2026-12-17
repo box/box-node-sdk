@@ -17,14 +17,14 @@ export type ShuttleReportV2026R0FormatField = 'xlsx' | 'csv' | string;
 export type ShuttleReportV2026R0UsersScopeField = 'migrated' | 'all' | string;
 export class ShuttleReportV2026R0 {
   /**
-   * The unique identifier for the shuttle report. */
+   * The unique identifier for the Shuttle report. */
   readonly id!: string;
   /**
    * The value will always be `shuttle_report`. */
   readonly type: ShuttleReportV2026R0TypeField =
     'shuttle_report' as ShuttleReportV2026R0TypeField;
   /**
-   * The unique identifier of the shuttle run this report was generated
+   * The unique identifier of the Shuttle run this report was generated
    * for. */
   readonly runId!: string;
   /**
@@ -105,13 +105,13 @@ export class ShuttleReportV2026R0 {
 }
 export interface ShuttleReportV2026R0Input {
   /**
-   * The unique identifier for the shuttle report. */
+   * The unique identifier for the Shuttle report. */
   readonly id: string;
   /**
    * The value will always be `shuttle_report`. */
   readonly type?: ShuttleReportV2026R0TypeField;
   /**
-   * The unique identifier of the shuttle run this report was generated
+   * The unique identifier of the Shuttle run this report was generated
    * for. */
   readonly runId: string;
   /**
