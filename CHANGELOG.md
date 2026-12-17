@@ -2,6 +2,13 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+### [10.22.1](https://github.com/box/box-node-sdk/compare/v10.22.0...v10.22.1) (2026-12-17)
+
+
+### Bug Fixes
+
+* Replace `proxy-agent` with protocol-specific proxy agents (box/box-codegen[#1006](https://github.com/box/box-node-sdk/issues/1006)) ([#1796](https://github.com/box/box-node-sdk/issues/1796)) ([849e94a](https://github.com/box/box-node-sdk/commit/849e94a0881537fd9f0d12f86b05aef5c577eba7))
+
 ## [10.22.0](https://github.com/box/box-node-sdk/compare/v10.21.0...v10.22.0) (2026-12-11)
 
 
