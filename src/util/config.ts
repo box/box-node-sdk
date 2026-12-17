@@ -208,7 +208,7 @@ function updateRequestAgent(
       );
     }
 
-    const { ProxyAgent } = require('proxy-agent');
+    const { ProxyAgent } = require('./proxy-agent');
     params.request.agentClass = ProxyAgent;
     params.request.agentOptions = Object.assign(
       {},
